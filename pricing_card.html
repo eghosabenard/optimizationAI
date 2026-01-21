@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+:root {
+  --primary-color: #2563eb;
+  --primary-hover: #1e40af;
+  --text-dark: #111827;
+  --text-muted: #6b7280;
+  --border-color: #e5e7eb;
+  --card-bg: #ffffff;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: #f3f4f6;
+  padding: 40px;
+}
+
+.pricing-card {
+  max-width: 320px;
+  margin: auto;
+  background-color: var(--card-bg);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  border-radius: 12px;
+  padding: 24px;
+  text-align: center;
+}
+
+.pricing-card__title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 8px;
+}
+
+.pricing-card__price {
+  font-size: 1.25rem;
+  color: #16a34a;
+  margin-bottom: 20px;
+}
+
+.pricing-card__features {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 24px;
+  text-align: left;
+}
+
+.pricing-card__features li {
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border-color);
+  color: var(--text-muted);
+}
+
+.pricing-card__features li:last-child {
+  border-bottom: none;
+}
+
+.pricing-card__button {
+  width: 100%;
+  padding: 12px;
+  background-color: var(--primary-color);
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.pricing-card__button:hover {
+  background-color: var(--primary-hover);
+}
+
+.pricing-card__button:focus {
+  outline: 3px solid rgba(37, 99, 235, 0.4);
+}
+
+.pricing-card__button:active {
+  transform: scale(0.98);
+}
+</style>
+</head>
+
+<body>
+
+<div class="pricing-card">
+  <h2 class="pricing-card__title">Basic Plan</h2>
+  <p class="pricing-card__price">$9.99 / month</p>
+
+  <ul class="pricing-card__features">
+    <li>1 GB Storage</li>
+    <li>Basic Support</li>
+    <li>All Core Features</li>
+  </ul>
+
+  <button class="pricing-card__button">
+    Start Free Trial
+  </button>
+</div>
+
+</body>
+</html>
